@@ -1,0 +1,4 @@
+interface:
+  display_name: "儿童睡前童话"
+  short_description: "沿用《狼和七只小山羊》的水彩画风，统一分镜、轻动画、角色配音与成片归档"
+  default_prompt: "请用 $bedtime-story 把《小兔子找月亮》做成睡前童话，沿用系列画风和旁白，给角色安排自然的小动作。"

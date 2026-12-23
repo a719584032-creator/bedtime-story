@@ -1,0 +1,134 @@
+{
+  "旁白": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-10%",
+    "pitch": "-2Hz",
+    "direction": "温润的成年女声，像在床边讲给一个孩子听。画面转换时稍停，句尾轻落。",
+    "sample": "样音/旁白.mp3",
+    "text": "从前，在一片美丽的森林里，有一座红屋顶的小木屋。",
+    "source": "狼和七只小山羊 / 01_1"
+  },
+  "羊妈妈": {
+    "voice": "zh-CN-XiaoyiNeural",
+    "rate": "-13%",
+    "pitch": "-5Hz",
+    "direction": "柔厚、靠近，比旁白稍慢。先轻唤孩子，再把提醒的关键词说稳。",
+    "sample": "样音/羊妈妈.mp3",
+    "text": "妈妈要去找吃的。你们在家，可要当心大灰狼呀！",
+    "source": "狼和七只小山羊 / 04_1"
+  },
+  "小羊": {
+    "voice": "zh-CN-XiaoyiNeural",
+    "rate": "-6%",
+    "pitch": "+19Hz",
+    "direction": "明亮、有笑意，接话利落。齐答时听起来像孩子们在商量，别喊口号。",
+    "sample": "样音/小羊.mp3",
+    "text": "妈妈，您放心吧！我们会小心的。",
+    "source": "狼和七只小山羊 / 05_1"
+  },
+  "小七": {
+    "voice": "zh-CN-XiaoyiNeural",
+    "rate": "-10%",
+    "pitch": "+24Hz",
+    "direction": "比小羊更细、更轻，想一想才开口。疑问时轻抬尾音，害怕时缩小音量。",
+    "sample": "样音/小七.mp3",
+    "text": "先把您的脚伸出来，让我们瞧瞧！",
+    "source": "狼和七只小山羊 / 17_1"
+  },
+  "大灰狼": {
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "-12%",
+    "pitch": "-5Hz",
+    "direction": "默认声线。厚重、粗犷、带有低吼，咬紧关键词，尾音下沉。适合常规对白、催门和警告。",
+    "sample": "样音/大灰狼-A-粗嗓低吼.mp3",
+    "text": "孩子们，快开门呀！",
+    "source": "狼和七只小山羊 / 试音 / older → A-粗嗓低吼",
+    "variant": "A",
+    "postprocess": {
+      "script": "../scripts/wolf_voice.py",
+      "style": "A"
+    }
+  },
+  "大灰狼E": {
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "-12%",
+    "pitch": "-5Hz",
+    "direction": "同一角色暴怒或露出真面目时使用。压低声线，喉音更粗重，短句爆发，保持清晰，不突然提高音量。",
+    "sample": "样音/大灰狼-E-野兽咆哮.mp3",
+    "text": "孩子们，快开门呀！",
+    "source": "狼和七只小山羊 / 试音 / older → E-野兽咆哮",
+    "variant": "E",
+    "postprocess": {
+      "script": "../scripts/wolf_voice.py",
+      "style": "E"
+    }
+  },
+  "狼学妈妈": {
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-7%",
+    "pitch": "+32Hz",
+    "direction": "保留狼的咬字和停顿，刻意抬高、拖甜尾音，透出一点破绽。",
+    "sample": "样音/狼学妈妈.mp3",
+    "text": "开门呀，我亲爱的孩子们！妈妈回来啦！",
+    "source": "狼和七只小山羊 / 11_1"
+  },
+  "狐狸": {
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-12%",
+    "pitch": "+6Hz",
+    "direction": "B · 油嘴滑舌。明亮的男声，略带靠前的鼻音，笑着恭维，话接得快。哄劝时轻轻带过“您就”，尾音一挑，把狡黠藏在客气里。",
+    "sample": "样音/狐狸-B-油嘴滑舌.mp3",
+    "text": "哎呀，您的嗓子真好，您就唱几句吧！",
+    "source": "狐狸和乌鸦 / 21、29、30 → B-油嘴滑舌",
+    "variant": "B",
+    "postprocess": {
+      "script": "../scripts/fox_voice.py",
+      "style": "B"
+    }
+  },
+  "小乌鸦": {
+    "voice": "zh-CN-XiaoyiNeural",
+    "rate": "-10%",
+    "pitch": "+13Hz",
+    "direction": "偏亮的少年感女声，像在自言自语。得意时略加快，想明白后轻收。",
+    "sample": "样音/小乌鸦.mp3",
+    "text": "这根树枝又高又稳，就在这儿慢慢吃吧。",
+    "source": "狐狸和乌鸦 / 05"
+  },
+  "晚安旁白": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-21%",
+    "pitch": "-6Hz",
+    "direction": "沿用旁白的音色，慢下来，音高轻落，最后一个称呼说完整后留白。",
+    "sample": "样音/晚安旁白.mp3",
+    "text": "晚安，小朋友。",
+    "source": "狐狸和乌鸦 / 49"
+  },
+  "小蝌蚪": {
+    "voice": "zh-CN-XiaoyiNeural",
+    "rate": "-11%",
+    "pitch": "+22Hz",
+    "direction": "好奇、清亮，小心地提出问题，重音放在最想知道的那个词上。",
+    "sample": "样音/小蝌蚪.mp3",
+    "text": "我们的妈妈长什么样呀？",
+    "source": "小蝌蚪找妈妈 / 019"
+  },
+  "伙伴": {
+    "voice": "zh-CN-YunxiaNeural",
+    "rate": "-12%",
+    "pitch": "+7Hz",
+    "direction": "清爽的少年声，起句爽快，带着同伴向前，停下来等对方回答。",
+    "sample": "样音/伙伴.mp3",
+    "text": "走，咱们一起去找她！",
+    "source": "小蝌蚪找妈妈 / 021"
+  },
+  "乌龟伯伯": {
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-19%",
+    "pitch": "-13Hz",
+    "direction": "低缓圆润，开口带点笑意，像耐心等孩子听明白的长辈。",
+    "sample": "样音/乌龟伯伯.mp3",
+    "text": "呵呵，我是乌龟伯伯呀。",
+    "source": "小蝌蚪找妈妈 / 033"
+  }
+}
